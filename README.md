@@ -4,9 +4,9 @@ Sol 是一只白发短双马尾、穿绿白水手服的 Windows 桌宠。她会�
 
 ## 下载与安装
 
-1. 打开此仓库的 **Releases**，进入 **v1.15.4**，在 **Assets** 下载下面两个文件，并放到同一文件夹。
-   - `Sol-1.15.4-Windows-Setup.exe` 为安装程序，内含主程序、姿势和配音。
-   - `Sol-1.15.4-Transitions.bin` 为完整动作过渡数据。请保留文件名。
+1. 在 [v1.15.4 发布页](https://github.com/fnegling7/sol-desktop-pet/releases/tag/v1.15.4) 或通过下方直达链接下载两个文件，放到同一文件夹。
+   - [Windows 安装程序（347 MB）](https://github.com/fnegling7/sol-desktop-pet/releases/download/v1.15.4/Sol-1.15.4-Windows-Setup.exe) 内含主程序、姿势和配音。
+   - [动作过渡数据（2.14 GB）](https://github.com/fnegling7/sol-desktop-pet/releases/download/v1.15.4/Sol-1.15.4-Transitions.bin) 包含完整过渡动画。请保留文件名。
 2. 双击 `Sol-1.15.4-Windows-Setup.exe`，选择安装位置，点击 **安装**。安装程序会自动校验动作数据。安装目录约占 2.5 GB，下载文件和安装目录放在同一块盘时建议预留 5 GB。
 3. 点击 **启动 Sol**。下次可以从开始菜单打开，也可以双击安装目录中的 `Sol.exe`。桌宠和配音可离线使用。
 
